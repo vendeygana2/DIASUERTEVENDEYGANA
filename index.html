@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones - Día de Suerte y Premios</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .logo-container {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .logo {
+            max-width: 300px;
+            height: auto;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 32px;
+            background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            padding: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 8px;
+            margin-top: 25px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 20px;
+        }
+        .highlight {
+            background-color: #fff8e1;
+            padding: 15px;
+            border-left: 4px solid #FFD700;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .btn {
+            display: inline-block;
+            width: 250px;
+            margin: 25px 10px;
+            padding: 15px;
+            background: linear-gradient(to bottom, #4ECDC4, #44A08D);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            background: linear-gradient(to bottom, #FF6B6B, #FF8E53);
+        }
+        .btn-secondary {
+            background: linear-gradient(to bottom, #6c757d, #5a6268);
+        }
+        .btn-secondary:hover {
+            background: linear-gradient(to bottom, #5a6268, #4e555b);
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 1000;
+            overflow: auto;
+        }
+        .modal-content {
+            position: relative;
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            width: 85%;
+            max-width: 700px;
+            border-radius: 15px;
+            max-height: 85vh;
+            overflow-y: auto;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+            text-align: left;
+        }
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #aaa;
+            transition: color 0.3s;
+        }
+        .close:hover {
+            color: #FF6B6B;
+        }
+        .accept-container {
+            margin-top: 25px;
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+        .accept-container label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        #acceptCheckbox {
+            margin-right: 10px;
+            transform: scale(1.3);
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 15px;
+            padding-left: 5px;
+            line-height: 1.5;
+        }
+        li strong {
+            color: #2c3e50;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            color: #7f8c8d;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        .thank-you {
+            font-size: 24px;
+            color: #4ECDC4;
+            margin: 20px 0;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            .modal-content {
+                width: 90%;
+                padding: 20px;
+            }
+            .logo {
+                max-width: 220px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            .btn {
+                width: 90%;
+                font-size: 16px;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="https://www.vendeygana.net/assets/img/logo-1.png" alt="Logo Vende y Gana" class="logo">
+        </div>
+        
+        <h1>Día de Suerte y Premios</h1>
+        <p class="subtitle">Términos y Condiciones de Participación</p>
+        
+        <button class="btn" onclick="openModal()">Ver Términos y Condiciones</button>
+        
+        <div class="footer">
+            © 2023 Vende y Gana - Todos los derechos reservados
+        </div>
+        
+        <!-- Modal de Términos y Condiciones -->
+        <div id="termsModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                
+                <div class="logo-container">
+                    <img src="https://www.vendeygana.net/assets/img/logo-1.png" alt="Logo Vende y Gana" class="logo">
+                </div>
+                
+                <h2>TÉRMINOS Y CONDICIONES - DÍA DE SUERTE Y PREMIOS</h2>
+                
+                <div class="highlight">
+                    <strong>IMPORTANTE:</strong> Al participar en el "Día de Suerte y Premios", aceptas cumplir con todos los términos y condiciones establecidos a continuación.
+                </div>
+                
+                <h3>1. AFILIACIÓN A "VENDE Y GANA"</h3>
+                <p>Esta promoción está afiliada exclusivamente al programa "Vende y Gana". Para poder participar y reclamar cualquier premio, debes estar registrado correctamente en dicho programa.</p>
+                
+                <h3>2. RECLAMO DE PREMIOS</h3>
+                <p>El ganador debe reclamar su premio dentro de las <strong>12 horas siguientes</strong> a haber sido notificado como ganador. Pasado este tiempo, el premio se considerará no reclamado y se procederá a un nuevo sorteo.</p>
+                
+                <h3>3. HORARIO DE ATENCIÓN</h3>
+                <p>El reclamo de premios solo será válido durante el horario de atención establecido: <strong>Lunes a Viernes de 9:00 am a 6:00 pm</strong>. Los reclamos realizados fuera de este horario serán atendidos el siguiente día hábil.</p>
+                
+                <h3>4. NÚMERO DE CUPÓN GANADOR</h3>
+                <p>Es <strong>obligatorio guardar el número de cupón ganador</strong> ya que será solicitado al momento de reclamar el premio. Sin este número, no será posible validar tu premio.</p>
+                
+                <h3>5. VERIFICACIÓN DE GANADOR</h3>
+                <ol>
+                    <li><strong>Llene correctamente los datos que se le piden</strong> pues con ellos le contactaremos para hacerle entrega de su premio.</li>
+                    <li><strong>Usted dispone del premio, lo puede reclamar el día que guste</strong> (dentro de los 7 días siguientes a la promoción) y podrá venderlo o traspasarlo a quien usted desee.</li>
+                </ol>
+                
+                <h3>6. PREMIOS Y ENTREGAS</h3>
+                <p>Los premios ofrecidos en el "Día de Suerte y Premios" son los que se muestran en la promoción. No se realizan cambios ni sustituciones, excepto por decisión expresa de los organizadores.</p>
+                
+                <h3>7. LIMITACIONES</h3>
+                <p>Solo una participación por persona. Cualquier intento de duplicar participaciones resultará en la descalificación inmediata.</p>
+                
+                <h3>8. ACEPTACIÓN DE TÉRMINOS</h3>
+                <p>La participación en esta promoción implica la aceptación total de estos términos y condiciones, así como las decisiones de los organizadores, que serán inapelables.</p>
+                
+                <div class="accept-container">
+                    <label>
+                        <input type="checkbox" id="acceptCheckbox"> He leído y acepto los términos y condiciones
+                    </label>
+                    <button class="btn" onclick="acceptTerms()">Aceptar y Continuar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal de Agradecimiento -->
+        <div id="thankYouModal" class="modal">
+            <div class="modal-content" style="text-align: center;">
+                <span class="close" onclick="closeThankYouModal()">&times;</span>
+                
+                <div class="logo-container">
+                    <img src="https://www.vendeygana.net/assets/img/logo-1.png" alt="Logo Vende y Gana" class="logo">
+                </div>
+                
+                <h2>¡Gracias por preferirnos!</h2>
+                
+                <div class="thank-you">
+                    <p>Su aceptación de términos y condiciones ha sido registrada correctamente.</p>
+                </div>
+                
+                <p>Ahora puede continuar disfrutando de todos los beneficios de Vende y Gana.</p>
+                
+                <a href="https://www.vendeygana.net/user/" class="btn">Volver a Vende y Gana</a>
+                <button class="btn btn-secondary" onclick="closeThankYouModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Función para abrir la ventana emergente de términos
+        function openModal() {
+            document.getElementById('termsModal').style.display = 'block';
+            // Desmarcar checkbox al abrir
+            document.getElementById('acceptCheckbox').checked = false;
+            // Desplazarse al principio del modal
+            document.querySelector('.modal-content').scrollTop = 0;
+        }
+        
+        // Función para cerrar la ventana emergente de términos
+        function closeModal() {
+            document.getElementById('termsModal').style.display = 'none';
+        }
+        
+        // Función para abrir la ventana emergente de agradecimiento
+        function openThankYouModal() {
+            document.getElementById('thankYouModal').style.display = 'block';
+        }
+        
+        // Función para cerrar la ventana emergente de agradecimiento
+        function closeThankYouModal() {
+            document.getElementById('thankYouModal').style.display = 'none';
+        }
+        
+        // Función para aceptar los términos
+        function acceptTerms() {
+            if (document.getElementById('acceptCheckbox').checked) {
+                closeModal();
+                setTimeout(openThankYouModal, 300);
+            } else {
+                alert('Debes aceptar los términos y condiciones para continuar.');
+            }
+        }
+        
+        // Cerrar la ventana al hacer clic fuera del contenido
+        window.onclick = function(event) {
+            const termsModal = document.getElementById('termsModal');
+            const thankYouModal = document.getElementById('thankYouModal');
+            
+            if (event.target === termsModal) {
+                closeModal();
+            }
+            if (event.target === thankYouModal) {
+                closeThankYouModal();
+            }
+        }
+        
+        // Cerrar con tecla Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                closeModal();
+                closeThankYouModal();
+            }
+        });
+    </script>
+</body>
+</html>
